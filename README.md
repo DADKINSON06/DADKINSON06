@@ -18,7 +18,7 @@
 
 ## Professional Summary
 
-*Add your professional summary above to display it here.*
+*Dedicated and detail-oriented IT professional transitioning from a successful 16-year military career in electronic systems repair, database administration, and technical instruction. Currently completing the Information Technology Security Administration (ITSA) program at MyComputerCareer. Proven expertise in complex troubleshooting, technical training, and system management. Seeking an entry-level IT position to leverage hands-on skills in network administration, cloud deployment (Azure), cybersecurity, and hardware/software support.*
 
 ---
 
